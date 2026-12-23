@@ -154,4 +154,184 @@ DESCRIPTION:Warm up 10–15 min easy plus drills and progressive strides
  per 400 m. Record splits and RPE.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20261223@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:25 min easy + strides
+DESCRIPTION:5 min at 6:15–6:30/km\; 10 min at 5:45–6:00/km\; 10 min at 
+ 5:30–5:45/km if comfortable. 4 × 80 m strides\, walk back. RPE 3–4. R
+ un in cooler conditions.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20261226@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:6 × 400 m
+DESCRIPTION:102–104 sec per rep\; 60 sec recovery. Warm up 10–15 min an
+ d cool down 5–10 min. Progress only if recovered and prior session contr
+ olled. Hold intensity if unexplained exercise intolerance returns. RPE 7
+ –8\; training partner if available.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20261229@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:8 × 400 m
+DESCRIPTION:100–102 sec per rep\; 60 sec recovery. Warm up 10–15 min an
+ d cool down 5–10 min. Progress only if recovered and prior session contr
+ olled. Hold intensity if unexplained exercise intolerance returns. RPE 7
+ –8\; training partner if available.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20261231@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:30 min easy + strides
+DESCRIPTION:Conversational RPE 3–4\; 4 × 80 m strides\, walk back.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270103@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:3 × 5 min threshold
+DESCRIPTION:2 min easy recovery\; RPE 6–7. Warm up 10–15 min and cool d
+ own 5–10 min. Progress only if recovered and prior session controlled. H
+ old intensity if unexplained exercise intolerance returns. Indicative pace
+  4:45–5:05/km\; prioritise effort.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270105@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:5 × 600 m
+DESCRIPTION:2:30–2:33 per rep\; 75 sec recovery. Warm up 10–15 min and 
+ cool down 5–10 min. Progress only if recovered and prior session control
+ led. Hold intensity if unexplained exercise intolerance returns. RPE 7–8
+ \; training partner if available.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270107@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:35 min easy + strides
+DESCRIPTION:Conversational RPE 3–4\; 4 × 100 m strides\, walk back.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270110@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:3 × 6 min threshold
+DESCRIPTION:2 min easy recovery\; RPE 6–7. Warm up 10–15 min and cool d
+ own 5–10 min. Progress only if recovered and prior session controlled. H
+ old intensity if unexplained exercise intolerance returns. Indicative pace
+  4:45–5:05/km\; prioritise effort.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270112@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:4 × 800 m
+DESCRIPTION:3:20–3:24 per rep\; 90 sec recovery. Warm up 10–15 min and 
+ cool down 5–10 min. Progress only if recovered and prior session control
+ led. Hold intensity if unexplained exercise intolerance returns. RPE 7–8
+ \; training partner if available.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270114@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:40 min easy + strides
+DESCRIPTION:Conversational RPE 3–4\; 4 × 100 m strides\, walk back.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270117@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:3 × 8 min threshold
+DESCRIPTION:2 min easy recovery\; RPE 6–7. Warm up 10–15 min and cool d
+ own 5–10 min. Progress only if recovered and prior session controlled. H
+ old intensity if unexplained exercise intolerance returns. Indicative pace
+  4:45–5:05/km\; prioritise effort.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270119@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:3 × 1 km
+DESCRIPTION:4:05–4:15 per rep\; 90 sec recovery. Warm up 10–15 min and 
+ cool down 5–10 min. Progress only if recovered and prior session control
+ led. Hold intensity if unexplained exercise intolerance returns. RPE 7–8
+ \; training partner if available.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270121@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:30 min easy + strides
+DESCRIPTION:Conversational RPE 3–4\; 4 × 80 m strides\, walk back.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270124@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:15–20 min controlled tempo
+DESCRIPTION:RPE 6–7\; no maximal effort. Warm up 10–15 min and cool dow
+ n 5–10 min. Progress only if recovered and prior session controlled. Hol
+ d intensity if unexplained exercise intolerance returns. Indicative pace 4
+ :45–5:05/km\; prioritise effort.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-running-plan-20270127@mss-calendar
+DTSTAMP:20261223T032600Z
+LAST-MODIFIED:20261223T032600Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Football preseason resumes
+DESCRIPTION:Provisional return date\; adjust running workload around footba
+ ll.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
