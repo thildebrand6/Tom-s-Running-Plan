@@ -25,7 +25,7 @@ Personal pilot · 27 December 2026 · Melbourne time
 
 ## Verification record
 
-**27 December, 15:35 check pending.** Compare the two modification times and the report generation time with the 14:47 manual refresh. A later pair of writes is consistent with automatic collection. Confirm the trigger itself in Apps Script → Executions using the time-driven runCloud entry. Check that no manual preview ran at that time.
+**27 December 2026, 15:35 check — both updated.** The report generation time and both file modification times advanced after the manual refresh. Both original files remained private, with no duplicates. This is consistent with automatic collection. Timestamps alone cannot confirm the trigger. Check Apps Script → Executions for a successful time-driven `runCloud` entry.
 
 ## What to give Claude
 
