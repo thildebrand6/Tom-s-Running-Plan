@@ -1,5 +1,7 @@
 # Tom’s running plan
 
+[RunSync history, architecture and maintainer handover](docs/RUNSYNC.md)
+
 ![Training roadmap from the November 2K build to January preseason](roadmap.svg)
 
 [Interactive roadmap](roadmap.html) · [Subscribe to the calendar](https://raw.githubusercontent.com/thildebrand6/Tom-s-Running-Plan/main/calendar.ics)
